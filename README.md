@@ -1,5 +1,19 @@
 # hprof-tools
 
+> [!WARNING]
+> **This standalone repository is superseded by [hprof-analyzer](https://github.com/parttimenerd/hprof-analyzer).**
+> The maintained redaction implementation lives in its
+> [`crates/hprof-redact`](https://github.com/parttimenerd/hprof-analyzer/tree/main/crates/hprof-redact)
+> workspace crate and ships as the **`hprof-analyzer redact`** command.
+> Install `hprof-analyzer` and use its `redact` subcommand for all new redaction work:
+>
+> ```sh
+> brew install parttimenerd/hprof-analyzer/hprof-analyzer
+> # or: cargo install hprof-analyzer
+>
+> hprof-analyzer redact input.hprof output-redacted.hprof
+> ```
+
 [![Build](https://github.com/parttimenerd/hprof-tools/actions/workflows/build.yml/badge.svg)](https://github.com/parttimenerd/hprof-tools/actions/workflows/build.yml) [![Maven Central Version](https://img.shields.io/maven-central/v/me.bechberger/hprof-tools)](https://search.maven.org/artifact/me.bechberger/hprof-tools)
 
 
